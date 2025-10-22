@@ -1,0 +1,109 @@
+body{font-family: sans-serif;
+    margin: 0;
+    background-color: #373737;
+   }
+
+    
+a{text-decoration: none;}
+
+header{display: flex;
+    height:100px;
+    background-color:#BF15B8;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;}
+
+ .logo{display: flex;
+    align-items: center;
+   color:aliceblue}
+
+ .logo img{height: 100px;
+    margin-right: 10px;}
+
+ nav a{font-weight: 600;
+   padding-right: 30px;
+   font-size: 1.4em;
+   color:aliceblue}
+
+ nav a:hover{color: yellow;}
+
+ #prueba {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 700px;
+ }
+
+ .nombre-pagina {font-size: 2.3em;}
+ h1 {font-size: 2.5em;
+      color: aliceblue;}
+
+#btnred {
+    height: 400px;
+    width: 400px;
+    border-radius: 200px;
+    background-color: red;
+    border: none;
+    display: none;
+}
+
+.textin {
+  font-size: 30px;
+  color: aliceblue;
+}
+
+#start {
+padding: 10px 20px;
+font-size: 25px;
+font-weight: bold;
+background-color:#A225C4;
+color:aliceblue;
+border-radius: 25px;
+border: none;
+}
+
+#start:hover {
+  transform: scale(1.05);
+  color: yellow;
+}
+
+#start:active {
+  background-color: #721A8A;
+}
+
+#score {display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3.5em;
+  font-weight: bold;
+  height: 650px;}
+
+#mensaje { display: none;
+color: aliceblue; }
+
+#temporizador { display: none;
+color: aliceblue;}
+
+#ms {display: none;
+color: aliceblue;}
+
+#new { display: none;
+  padding: 10px 20px;
+font-size: 25px;
+font-weight: bold;
+background-color:#A225C4;
+color:aliceblue;
+border-radius: 25px;
+border: none;}
+
+#wea {
+  display: flex;
+  justify-content: center;
+}
+
+#clasif {
+   font-size: 2.5em;
+  color: aliceblue;
+  display: none;
+}

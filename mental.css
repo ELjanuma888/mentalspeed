@@ -1,0 +1,75 @@
+html{
+   scroll-behavior: smooth;
+}
+
+
+body{font-family: sans-serif;
+    margin: 0;}
+
+a{text-decoration: none;}
+
+header{display: flex;
+    height:100px;
+    background-color:#BF15B8;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;}
+
+ .logo{display: flex;
+    align-items: center;
+   color:aliceblue}
+
+ .logo img{height: 100px;
+    margin-right: 10px;}
+
+ nav a{font-weight: 600;
+   padding-right: 30px;
+   font-size: 1.4em;
+   color:aliceblue}
+
+ nav a:hover{color: yellow;} 
+
+ h1 {font-size: 2.5em;}
+ h2 {font-size: 2.3em}
+
+p {text-align: justify;
+   font-size: 1.3em;
+   line-height: 1.8;}
+
+.container {max-width: 1250px; margin: auto; display: flex; flex-direction: column;}
+
+.reaccion { align-self: center; 
+   width: 800px; 
+   height: 500px;}
+
+.portero { align-self: center; 
+   width: 800px; 
+   height: 500px;}
+
+.rojo {
+   display: flex;
+   align-items: center;
+   gap: 1px;
+   padding: 25px 30px;
+   color: aliceblue;
+   background-color: #870A80;
+   font-weight: bold;
+   font-size: 1.7em;
+   border-radius: 15px;
+   border: none;
+}
+
+.rojo:hover {background-color: #CF0FC4;
+transform: scale(1.04);}
+
+.rojo:active {
+   background-color:#AD0DA4;
+   transform: scale(1.02);
+}
+
+.cuadro { width: 500px; }
+
+.botonsitos {
+   max-width: 1250px; margin: auto; display: flex; flex-direction: column; align-items: center; 
+}
+

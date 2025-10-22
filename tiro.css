@@ -1,0 +1,35 @@
+body{font-family: sans-serif;
+    margin: 0;}
+
+    
+a{text-decoration: none;}
+
+header{display: flex;
+    height:100px;
+    background-color:#BF15B8;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;}
+
+ .logo{display: flex;
+    align-items: center;
+   color:aliceblue}
+
+ .logo img{height: 100px;
+    margin-right: 10px;}
+
+ nav a{font-weight: 600;
+   padding-right: 30px;
+   font-size: 1.4em;
+   color:aliceblue}
+
+ nav a:hover{color: yellow;}
+
+ #prueba {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ }
+
+ h1 {font-size: 2.5em;}
+ h2 {font-size: 2.3em}
